@@ -1,35 +1,34 @@
-"}
 # 👋 Hi, I'm William Tan
 
 🎓 IT Business Information Systems @ Monash University  
-🚀 Building SaaS Projects  
+🚀 Building SaaS Products  
 
 ---
 
 ## 💡 About Me
-- Building TanShift (Staff Scheduling System)
-- Interested in business + tech
-- Learning full-stack development
+- Building TanShift (Staff Scheduling SaaS)
+- Interested in business systems & automation
+- Exploring startup ideas and digital products
 
 ---
 
 ## 🚀 Projects
 
-### 🔹 TanShift (Staff Scheduling SaaS)
-- Employee scheduling system
-- Availability submission
-- Auto rostering
+### 🔹 TanShift (SaaS)
+- Staff scheduling system for small businesses
+- Employee availability submission
+- Auto rostering system
 
-### 🔹 CoupleLove (Couple App)
-- Timeline + shared expense + habits
-- Romantic UI design
+### 🔹 CoupleLove (App)
+- Timeline + shared expense + habits tracking
+- Designed for couples daily life management
 
 ---
 
 ## 🛠 Tech Stack
-- HTML, CSS, JavaScript
-- React (learning)
-- Node.js (learning)
+- Frontend: HTML, CSS, JavaScript
+- Learning: React, Node.js
+- Tools: GitHub, VS Code
 
 ---
 
